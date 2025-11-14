@@ -1,0 +1,51 @@
+.bloc {
+color: black;
+background-color: white;
+}
+
+.dark-mode {
+background-color: black ;
+color: white;
+}
+
+.dark-mode .logo {
+background-color: rgb(44, 44, 51);
+color: white;
+}
+
+.dark-mode .rectangle{
+background-color: rgb(0, 0, 0);
+color: white;
+}
+
+.dark-mode .mojito{
+background-color: rgb(0, 0, 0);
+color: white;
+}
+
+.dark-mode .pina-colada{
+background-color: rgb(0, 0, 0);
+color: white;
+}
+
+.dark-mode .rectangle{
+background-color: rgb(0, 0, 0);
+color: white;
+}
+
+.dark-mode .Topbar{
+background-color: rgb(0, 0, 0);
+color: white;
+}
+
+.dark-mode .lien {
+color: white;
+}
+
+.dark-mode .lien2 {
+color: white;
+}
+
+.dark-mode p {
+color: white;
+}
